@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>대만 2박 3일 여행 일정표</title>
+  <title>여행 스케줄 플래너</title>
 
   <!-- 카카오톡 / Open Graph (OG) 공유 미리보기 메타 태그 -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="✈️ 대만 동기 여행 일정표">
   <meta property="og:description" content="맛있는 미식과 신나는 추억이 가득한 2박 3일 타이베이 우정 여행 일정!">
   <!-- 카카오톡 공유 시 보일 이미지 URL (인터넷에 공개된 이미지 주소를 입력해주세요) -->
-  <meta property="og:image" content="대만.jpg">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1542296332-2e4473faf563?auto=format&fit=crop&w=800&q=80">
   <meta property="og:image:width" content="800">
   <meta property="og:image:height" content="400">
 
@@ -129,19 +129,19 @@
           </div>
           <h1 class="font-jalnan text-base text-[#222222] mb-0.5">대만 동기 여행 일정</h1>
           <p class="text-xs font-semibold text-[#F94239] mb-1.5">✈️ 맛있는 미식과 신나는 추억이 가득한 2박 3일 타이베이 우정 여행!</p>
-          <p class="text-xs text-[#5C5C5C] font-medium">2027년 1월 8일 - 1월 10일 <span class="text-[#222222] font-bold">(2박 3일)</span></p>
+          <p class="text-xs text-[#5C5C5C] font-medium">2027년 1월 9일 - 1월 11일 <span class="text-[#222222] font-bold">(2박 3일)</span></p>
         </div>
 
         <!-- 모바일 일차 선택 탭 -->
         <div class="flex space-x-1.5 mt-3 overflow-x-auto no-scrollbar" id="day-tabs">
           <button onclick="switchDay(1)" id="tab-day-1" class="day-tab flex-1 py-2 px-2 text-xs font-bold text-center rounded-[10px] bg-[#F94239] text-white transition active:scale-95">
-            1일차 (1/8)
+            1일차 (1/9)
           </button>
           <button onclick="switchDay(2)" id="tab-day-2" class="day-tab flex-1 py-2 px-2 text-xs font-bold text-center rounded-[10px] bg-[#F5F5F5] text-[#707070] transition active:scale-95">
-            2일차 (1/9)
+            2일차 (1/10)
           </button>
           <button onclick="switchDay(3)" id="tab-day-3" class="day-tab flex-1 py-2 px-2 text-xs font-bold text-center rounded-[10px] bg-[#F5F5F5] text-[#707070] transition active:scale-95">
-            3일차 (1/10)
+            3일차 (1/11)
           </button>
         </div>
       </div>
@@ -163,8 +163,8 @@
     let currentDay = 1;
     let selectedPlaceId = 101;
 
-    // 여행 출발일 설정 (2027년 1월 8일)
-    const TARGET_DATE = new Date(2027, 0, 8); // 0 = 1월
+    // 여행 출발일 설정 (2027년 1월 9일)
+    const TARGET_DATE = new Date(2027, 0, 9); // 0 = 1월
 
     // 디데이 계산 함수
     function calculateDDay() {
@@ -334,7 +334,7 @@
       if (currentDay === 1) {
         navHtml = `
           <button onclick="switchDay(2)" class="w-full py-3 px-4 bg-white border border-[#E6E6E6] rounded-[14px] text-xs font-bold text-[#222222] hover:bg-[#FAFAFA] active:scale-[0.99] transition flex items-center justify-center space-x-2 shadow-flat">
-            <span>2일차(1/9) 일정 보기</span>
+            <span>2일차(1/10) 일정 보기</span>
             <svg class="w-4 h-4 text-[#F94239]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
           </button>
         `;
@@ -355,7 +355,7 @@
         navHtml = `
           <button onclick="switchDay(2)" class="w-full py-3 px-4 bg-white border border-[#E6E6E6] rounded-[14px] text-xs font-bold text-[#222222] hover:bg-[#FAFAFA] active:scale-[0.99] transition flex items-center justify-center space-x-2 shadow-flat">
             <svg class="w-4 h-4 text-[#707070]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
-            <span>2일차(1/9) 일정 보기</span>
+            <span>2일차(1/10) 일정 보기</span>
           </button>
         `;
       }
